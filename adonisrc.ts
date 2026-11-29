@@ -103,7 +103,12 @@ export default defineConfig({
   | the production build.
   |
   */
-  metaFiles: [],
+  metaFiles: [
+    {
+      "pattern": "database/migrations/**",
+      "reloadServer": false
+    }
+  ],
 
   hooks: {
     init: [
