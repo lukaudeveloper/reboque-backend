@@ -18,7 +18,7 @@ const corsConfig = defineConfig({
    * In production, keep an explicit allowlist (empty by default, so no
    * cross-origin browser access is allowed until configured).
    */
-  origin: app.inDev ? true : ['https://twolink.twolinksolution1.workers.dev (https://twolink.twolinksolution1.workers.dev)'],
+  origin: app.inDev ? true : ['https://twolink.twolinksolution1.workers.dev'],
 
   /**
    * HTTP methods accepted for cross-origin requests.
